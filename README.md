@@ -14,7 +14,7 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Mr.Bricolage Suggest API](#mrbricolage-suggest-api) | `/v2/mrbricolage/suggest` | 3 | Live Mr.Bricolage product suggestions for a search keyword or EAN, including title, URL, image, price and currency. |
+| [Mr.Bricolage Suggest API](#mrbricolage-suggest-api) | `/v2/mrbricolage/suggest` | 300 | Live Mr.Bricolage product suggestions for a search keyword or EAN, including title, URL, image, price and currency. |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 Live Mr.Bricolage product suggestions for a search keyword or EAN, including title, URL, image, price and currency.
 
-`GET | POST https://api.piloterr.com/v2/mrbricolage/suggest` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/mrbricolage/suggest` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -199,7 +199,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/mrbricolage/suggest` **3**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/mrbricolage/suggest` **300**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Mr.Bricolage API return?
 
